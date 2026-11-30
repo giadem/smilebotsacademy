@@ -1136,3 +1136,63 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* Footer legal link */
+.footer-legal-link {
+  color: var(--text-dim);
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.footer-legal-link:hover {
+  color: var(--primary-blue);
+}
+
+/* Legal pages (Privacy Policy) */
+.legal-content {
+  max-width: 760px;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+.legal-content h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 2.25rem 0 0.6rem;
+}
+
+.legal-content h2:first-child {
+  margin-top: 0;
+}
+
+.legal-content p {
+  margin-bottom: 0.9rem;
+}
+
+.legal-content ul {
+  margin: 0 0 0.9rem 1.25rem;
+  padding: 0;
+}
+
+.legal-content li {
+  margin-bottom: 0.4rem;
+}
+
+.legal-content a {
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+.legal-content a:hover {
+  text-decoration: underline;
+}
+
+.legal-updated {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}

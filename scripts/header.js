@@ -31,6 +31,8 @@
         activePage = 'news';
       } else if (pageAttr === 'gallery' || pathname.includes('photogallery') || pathname.includes('gallery')) {
         activePage = 'gallery';
+      } else if (pageAttr === 'privacy' || pathname.includes('privacy')) {
+        activePage = 'privacy';
       } else {
         activePage = 'home';
       }
@@ -45,6 +47,9 @@
       } else if (activePage === 'gallery') {
         itUrl = '/photogallery';
         enUrl = '/photogallery_en';
+      } else if (activePage === 'privacy') {
+        itUrl = '/privacy';
+        enUrl = '/privacy_en';
       } else {
         itUrl = '/';
         enUrl = '/index_en';
