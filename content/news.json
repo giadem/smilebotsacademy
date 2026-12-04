@@ -1,5 +1,18 @@
 [
   {
+    "id": "news-6",
+    "title": "Santa Robot Clash 2026: ottimi risultati per 13176A e 13176B",
+    "title_en": "Santa Robot Clash 2026: great results for 13176A and 13176B",
+    "date": "2026-12-04",
+    "category": "Competizioni",
+    "category_en": "Competitions",
+    "image": "/src/news/santa_basel_26.jpg",
+    "summary": "Le squadre 13176A e 13176B hanno partecipato al Santa Robot Clash 2026 a Basilea, conquistando il 3° e 4° posto all'Excellence Award, il 4° e 7° posto in classifica e il 2° posto agli Skills.",
+    "summary_en": "Teams 13176A and 13176B competed at the Santa Robot Clash 2026 in Basel, earning 3rd and 4th place for the Excellence Award, 4th and 7th place overall and 2nd place in Skills.",
+    "content": "Venerdì 4 dicembre le squadre 13176A e 13176B di Smilebots hanno preso parte al Santa Robot Clash 2026, torneo della VEX V5 Robotics Competition ospitato dall'International School Basel.\n\nÈ stata un'esperienza molto bella e interessante: una giornata intensa di partite, confronto con le altre squadre e tanti spunti per migliorare. Siamo davvero soddisfatti dei risultati ottenuti.\n\nIl risultato di cui andiamo più fieri riguarda l'Excellence Award. Premia la squadra più completa e tiene conto del colloquio con i giudici, del quaderno di progettazione, della classifica e delle prove Skills. Le nostre squadre si sono classificate al 3° e al 4° posto.\n\nNella classifica generale la squadra 13176B ha chiuso al 4° posto e la 13176A al 7° posto.\n\nAnche nelle Robot Skills la 13176B ha fatto un'ottima prova: è arrivata 2ª assoluta ed è stata la migliore tra le squadre svizzere.\n\nRingraziamo l'International School Basel per l'organizzazione e tutte le squadre per le belle sfide. Ora torniamo al lavoro per migliorare i nostri robot in vista delle prossime competizioni!",
+    "content_en": "On Friday, December 4, Smilebots teams 13176A and 13176B took part in the Santa Robot Clash 2026, a VEX V5 Robotics Competition tournament hosted by the International School Basel.\n\nIt was a great and very interesting experience: an intense day of matches, competing against other teams and finding plenty of ideas for improvement. We are really happy with our results.\n\nThe result we are proudest of is the Excellence Award. It goes to the most well-rounded team and takes into account the judges' interview, the engineering notebook, the rankings and the Skills runs. Our teams placed 3rd and 4th.\n\nIn the overall rankings, team 13176B finished 4th and team 13176A finished 7th.\n\nTeam 13176B also did very well in the Robot Skills: it placed 2nd overall and was the best Swiss team.\n\nWe thank the International School Basel for organizing the event and all the teams for the great matches. Now it's back to work to improve our robots for the next competitions!"
+  },
+  {
     "id": "news-5",
     "title": "Gli Smilebots all'Aiglon Robot Rumble",
     "title_en": "The Smilebots at the Aiglon Robot Rumble",
