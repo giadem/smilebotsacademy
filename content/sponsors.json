@@ -3,7 +3,7 @@
     "id": "microavia",
     "name": "Microavia",
     "tier": "Partner",
-    "logo": "src/sponsors/microavia.png",
+    "logo": "src/sponsors/microavia.svg",
     "website": "https://microavia.com"
   },
   {
@@ -33,5 +33,12 @@
     "tier": "Partner",
     "logo": "src/sponsors/pl3_logo.png",
     "website": "https://pl3group.com/en/"
+  },
+  {
+    "id": "3dmakes",
+    "name": "3DMAKES",
+    "tier": "Partner",
+    "logo": "src/sponsors/3dmakes.svg",
+    "website": "https://3dmakes.ch/"
   }
 ]
